@@ -1,0 +1,8 @@
+node_modules/
+.npm-cache/
+dist/
+*.log
+qa*.png
+reference/
+tmp/
+*.tgz
