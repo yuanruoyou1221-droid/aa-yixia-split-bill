@@ -1,6 +1,13 @@
 {
   "name": "aa-split-assistant",
   "version": "0.0.0",
+  "description": "一个面向聚餐、旅行和合租场景的轻量级 AA 分账助手",
+  "license": "MIT",
+  "homepage": "https://yuanruoyou1221-droid.github.io/aa-yixia-split-bill/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yuanruoyou1221-droid/aa-yixia-split-bill.git"
+  },
   "private": true,
   "type": "module",
   "scripts": {
